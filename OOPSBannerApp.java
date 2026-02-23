@@ -1,14 +1,26 @@
 /**
- * OOPSBannerApp UC1 - OOPS Banner Display Application
+ * OOPSBannerApp UC2 - Banner Display Application
  *
- * This class demonstrates a simple Java application that displays the Object
- * Oriented Programming System OOPS acronym to the console.
+ * This class displays a stylized "OOPS" banner in the console.
+ * The spacing is carefully calibrated to match the visual layout
+ * of the provided reference image.
  *
  * @author Developer
- * @version 1.0
+ * @version 2.1
  */
 public class OOPSBannerApp {
+
     public static void main(String[] args) {
-        System.out.println("OOPS");
+
+        // Line 1: Top caps of O, O, P and S
+        System.out.println("   ****    " + " " + "   ****    " + " " + "**********  "+ " " + "**********");
+        System.out.println(" **     ** " + " " + " **     ** " + " " + "*********** "+ " " + "**********");
+        System.out.println("**       **" + " " + "**       **" + " " + "**        **"+ " " + "**        ");
+        System.out.println("**       **" + " " + "**       **" + " " + "**        **"+ " " + "**        ");
+        System.out.println("**       **" + " " + "**       **" + " " + "**       ** "+ " " + "**********");
+        System.out.println("**       **" + " " + "**       **" + " " + "*********   "+ " " + "**********");
+        System.out.println("**       **" + " " + "**       **" + " " + "***         "+ " " + "        **");
+        System.out.println(" **     ** " + " " + " **     ** " + " " + "***         "+ " " + "        **");
+        System.out.println("   ****    " + " " + "   ****    " + " " + "***         "+ " " + "**********");
     }
 }
